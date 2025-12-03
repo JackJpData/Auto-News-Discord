@@ -1,0 +1,51 @@
+2025-08-02 15:10:36,547 - INFO - Logging setup complete for SubscriptionManager
+2025-08-02 15:13:44,426 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 13:58:56,530 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 13:59:17,354 - WARNING - Channel 213456789 not found for ticker TSLA
+2025-08-04 13:59:21,910 - WARNING - Channel 213456789 not found for ticker AMZN
+2025-08-04 13:59:25,139 - WARNING - Channel 123456789 not found for ticker AAPL
+2025-08-04 13:59:25,140 - WARNING - Channel 213456789 not found for ticker AAPL
+2025-08-04 13:59:27,307 - WARNING - Channel 123456789 not found for ticker MSFT
+2025-08-04 13:59:27,310 - WARNING - Channel 213456789 not found for ticker MSFT
+2025-08-04 14:04:00,254 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:09:00,259 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:14:00,277 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:19:00,305 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:24:00,319 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:29:00,316 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:34:00,333 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:39:00,337 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:44:00,354 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:45:41,510 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 14:45:45,177 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:49:45,435 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 14:49:48,915 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:51:36,837 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 14:51:42,283 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 14:56:42,288 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 15:01:42,296 - ERROR - Failed to load subscriptions.json: Extra data: line 2 column 26 (char 26)
+2025-08-04 15:04:18,091 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 15:42:35,143 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 15:43:41,518 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 15:59:31,811 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 16:02:07,589 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 16:06:37,458 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 17:30:51,744 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 17:33:04,925 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 17:38:30,553 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 18:02:34,837 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 20:56:35,479 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 20:57:57,103 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 20:58:13,168 - WARNING - No channels subscribed to ticker AMZN. News not sent.
+2025-08-04 22:21:22,937 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 22:21:44,712 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 22:22:26,311 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 22:22:44,044 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 22:45:53,200 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 22:46:12,743 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 22:46:27,653 - INFO - Logging setup complete for SubscriptionManager
+2025-08-04 22:46:44,186 - INFO - Logging setup complete for SubscriptionManager
+2025-08-05 11:26:56,760 - INFO - Logging setup complete for SubscriptionManager
+2025-08-05 11:34:35,650 - INFO - Logging setup complete for SubscriptionManager
+2025-08-05 11:53:30,313 - INFO - Logging setup complete for SubscriptionManager
+2025-08-07 20:42:24,880 - INFO - Logging setup complete for SubscriptionManager
